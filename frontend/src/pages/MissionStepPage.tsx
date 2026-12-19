@@ -1156,9 +1156,6 @@ export default function MissionStepPage() {
                       <ConflictBadge type={linkedConflict.type} size="sm" />
                     )}
                   </div>
-                  <p className="text-xs font-semibold opacity-80">
-                    Flag = lead for human review, never automatic proof of wrongdoing.
-                  </p>
                 </div>
               </div>
 

@@ -1,0 +1,2 @@
+record_id,batch_id,vehicle_id,delivery_date,signed_time,quantity_received,unit,location,notes
+CR-01,C-100,VAN-31,05/12/2026,11:00,40,boxes,Main Gate,Matches dispatch manifest

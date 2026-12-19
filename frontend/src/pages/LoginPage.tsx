@@ -74,9 +74,6 @@ export default function LoginPage() {
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Overview</span>
         </Link>
-        <span className="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-50 text-amber-800 border border-amber-200">
-          Simulation Only
-        </span>
       </div>
 
       {/* Main Centered Tactile Login Card */}
@@ -207,28 +204,7 @@ export default function LoginPage() {
             </div>
           )}
 
-          {/* Clear Fictional / Non-Sensitive Data Promise Strip */}
-          <div className="pt-4 border-t border-slate-100 space-y-2.5">
-            <div className="rounded-xl bg-emerald-50/70 border border-emerald-200 p-3.5 flex items-start gap-2.5">
-              <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
-              <div className="text-xs text-slate-700 leading-relaxed">
-                <span className="font-extrabold text-emerald-950 block mb-0.5">
-                  Fictional &amp; Non-Sensitive Data Promise
-                </span>
-                Contradiction Hunter is built strictly for fictional simulations and
-                non-sensitive test records. Every AI flag is treated as a neutral lead
-                requiring human review—never proof of wrongdoing.
-              </div>
-            </div>
-
-            <div className="flex items-center justify-center gap-2 text-[11px] font-semibold text-slate-500">
-              <UserCheck className="w-3.5 h-3.5 text-indigo-500" />
-              <span>Human-in-the-loop verification enforced across all cases</span>
-            </div>
-          </div>
         </TactileCard>
-
-        <SimDisclaimerBanner compact />
       </div>
 
       {/* Minimal Bottom Note */}

@@ -1,0 +1,20 @@
+{
+  "log_id": "FL-15",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-12-02T09:28:00+05:30",
+      "vehicle_id": "TRUCK-12",
+      "location": "West Dock",
+      "event": "UNLOAD_STARTED"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-12-02T10:18:00+05:30",
+      "vehicle_id": "TRUCK-12",
+      "location": "Bay C",
+      "event": "UNLOAD_COMPLETED"
+    }
+  ]
+}

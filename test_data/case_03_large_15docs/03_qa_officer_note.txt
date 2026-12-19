@@ -1,0 +1,8 @@
+Document ID: QA-03
+Author: S. Kapoor (QA Officer)
+Date Filed: 2026-12-03
+Incident Ref: Batch #B-710
+
+QA count verified 96 sealed units for Batch #B-710 inside Bay C on December 2, 2026.
+All outer cartons inspected were intact with no water damage observed.
+Note: separate cold-chain truck TRUCK-05 delivered 45 packs for Batch #B-711 on the same morning.

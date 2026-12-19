@@ -1,0 +1,9 @@
+Document ID: SUP-01
+Author: R. Menon (Depot Supervisor)
+Date Filed: 2026-12-03
+Incident Ref: Batch #B-710
+
+On December 2, 2026, truck TRUCK-12 arrived at the East Dock at 10:00 AM with Batch #B-710.
+The crew unloaded 120 sealed units from TRUCK-12 inside Bay C.
+I locked Bay C at 10:40 AM, and only after that did the temperature alarm trigger.
+I signed off the morning dispatch sheet around 10:55 AM.

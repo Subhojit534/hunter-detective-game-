@@ -924,13 +924,7 @@ export default function HomePage() {
             </TactileButton>
           </div>
 
-          {/* Mini Legend / Ethical Reminder */}
-          <div className="rounded-2xl bg-slate-100/90 border border-slate-200/80 px-3.5 py-2.5 flex items-center gap-2 text-[11px] font-semibold text-slate-500">
-            <ShieldCheck className="w-4 h-4 text-slate-400 shrink-0" />
-            <span className="leading-snug">
-              Fictional demo data · flags require human review
-            </span>
-          </div>
+          {/* Compact Footer Removed */}
         </aside>
       </div>
     </AppShell>

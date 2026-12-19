@@ -1,0 +1,30 @@
+{
+  "log_id": "TOW-LOG-07",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-11-17T17:45:00+05:30",
+      "vehicle_id": "CAR-44",
+      "location": "Ring Road Junction",
+      "event": "INCIDENT_REPORTED",
+      "details": "Automated crash alert received"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-11-17T17:52:00+05:30",
+      "vehicle_id": "CAR-44",
+      "location": "Ring Road Junction",
+      "event": "VEHICLE_MOVED",
+      "details": "Vehicle shifted to shoulder per telematics"
+    },
+    {
+      "entry_id": 3,
+      "timestamp": "2026-11-17T18:02:00+05:30",
+      "vehicle_id": "CAR-44",
+      "location": "Ring Road Junction",
+      "event": "TOW_REQUESTED",
+      "details": "Inbound call logged from driver mobile"
+    }
+  ]
+}

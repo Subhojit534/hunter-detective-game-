@@ -288,58 +288,11 @@ export function StreakPill({ streak, className = '' }: { streak: number; classNa
   );
 }
 
-export function SimDisclaimerBanner({
-  compact = false,
-  className = '',
-}: {
+export function SimDisclaimerBanner(_props: {
   compact?: boolean;
   className?: string;
 }) {
-  if (compact) {
-    return (
-      <div
-        className={[
-          'flex items-center gap-2.5 px-3.5 py-2 rounded-xl',
-          'bg-amber-50/90 border border-amber-200 text-amber-900 text-xs',
-          className,
-        ]
-          .filter(Boolean)
-          .join(' ')}
-      >
-        <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
-        <p className="leading-snug">
-          <strong className="font-display font-extrabold">Simulation Only:</strong> Fictional demo
-          data — model flags require human review and never prove wrongdoing.
-        </p>
-      </div>
-    );
-  }
-
-  return (
-    <div
-      className={[
-        'flex items-start gap-3 p-4 rounded-2xl',
-        'bg-amber-50/90 border border-amber-200 border-b-4 border-b-amber-300/80 text-amber-950',
-        className,
-      ]
-        .filter(Boolean)
-        .join(' ')}
-    >
-      <div className="w-9 h-9 rounded-xl bg-amber-100 border border-amber-200 flex items-center justify-center shrink-0">
-        <ShieldAlert className="w-5 h-5 text-amber-700" />
-      </div>
-      <div className="text-xs sm:text-sm leading-relaxed">
-        <p className="font-display font-extrabold text-amber-900">
-          Human-in-the-Loop Ethical Guardrail · Fictional Simulation
-        </p>
-        <p className="text-amber-800/90 mt-0.5">
-          Model flags highlight potential factual discrepancies across records — never proof of
-          dishonesty or wrongdoing. Always inspect verbatim quotes, clock/ clerical context, and
-          plausible benign explanations before acting.
-        </p>
-      </div>
-    </div>
-  );
+  return null;
 }
 
 export function StatusPill({ status, className = '' }: { status: string; className?: string }) {

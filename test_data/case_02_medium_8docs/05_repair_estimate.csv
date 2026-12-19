@@ -1,0 +1,3 @@
+record_id,claim_id,vehicle_id,date,time,quantity,unit,location,notes
+EST-01,CLM-902,CAR-44,18/11/2026,11:15,7,panels,Metro Workshop,"Front bumper, hood, fender, and door panels"
+EST-02,CLM-999,CAR-88,17/11/2026,14:20,1,windshield,Station Road,Unrelated separate glass replacement claim

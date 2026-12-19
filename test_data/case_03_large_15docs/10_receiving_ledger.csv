@@ -1,0 +1,4 @@
+record_id,batch_id,vehicle_id,delivery_date,signed_time,quantity_received,unit,location,notes
+RCV-101,B-710,TRUCK-12,02/12/2026,10:50,96,units,Bay C,Manual pallet tally
+RCV-102,B-711,TRUCK-05,02/12/2026,08:40,45,packs,Bay A,Cold-chain order — separate trip
+RCV-103,B-712,TRUCK-09,02/12/2026,13:15,60,boxes,Bay D,Afternoon packaging supply

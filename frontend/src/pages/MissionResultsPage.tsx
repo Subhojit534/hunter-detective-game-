@@ -1323,25 +1323,6 @@ export default function MissionResultsPage() {
           </TactileCard>
         </div>
 
-        {/* Mandatory Ethics Strip */}
-        <div className="space-y-2">
-          <SimDisclaimerBanner />
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/90 px-4 py-2.5 text-xs font-bold text-amber-900">
-            <span className="inline-flex items-center gap-2">
-              <ShieldAlert className="h-4 w-4 shrink-0 text-amber-700" />
-              <span>
-                Mandatory Ethics Guardrail:{' '}
-                <strong className="underline decoration-amber-400 underline-offset-2">
-                  Model Flag ≠ Proof of Wrongdoing — Human Review Required
-                </strong>
-              </span>
-            </span>
-            <span className="text-[11px] font-semibold text-amber-800">
-              Clerical delays, clock drift, and separate trips can explain apparent clashes.
-            </span>
-          </div>
-        </div>
-
         {/* 4 Interactive Tabs */}
         <div className="flex gap-2 overflow-x-auto pb-1 no-print print:hidden" role="tablist">
           {(
@@ -2160,12 +2141,12 @@ export default function MissionResultsPage() {
                 <p className="text-xs font-medium text-slate-600">{caseData.subtitle}</p>
               )}
             </div>
-            <div className="shrink-0 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1.5 text-right">
-              <div className="text-[9px] font-extrabold uppercase tracking-wider text-amber-800">
-                Fictional Data Notice
+            <div className="shrink-0 rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1.5 text-right">
+              <div className="text-[9px] font-extrabold uppercase tracking-wider text-indigo-700">
+                Audit Report
               </div>
-              <div className="text-[10px] font-semibold text-amber-900">
-                Simulation Only · Human Review
+              <div className="text-[10px] font-semibold text-slate-700">
+                Contradiction Hunter
               </div>
             </div>
           </div>
@@ -2523,13 +2504,13 @@ export default function MissionResultsPage() {
           </div>
         </section>
 
-        {/* 7. Mandatory Footer Disclaimer */}
+        {/* 7. Report Footer */}
         <footer className="mt-4 border-t-2 border-slate-900 pt-2.5 flex items-center justify-between gap-4 text-[10px] print-avoid-break">
-          <div className="font-black text-slate-900">
-            Model flag is never proof of wrongdoing — human review required.
+          <div className="font-bold text-slate-700">
+            Contradiction Hunter · Cross-Document Audit Summary
           </div>
           <div className="text-slate-500 whitespace-nowrap">
-            Contradiction Hunter · Fictional simulation data · {printDateLabel}
+            Generated {printDateLabel}
           </div>
         </footer>
       </div>

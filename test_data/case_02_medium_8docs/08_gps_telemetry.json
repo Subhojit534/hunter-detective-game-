@@ -1,0 +1,22 @@
+{
+  "log_id": "GPS-08",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-11-17T14:15:00+05:30",
+      "vehicle_id": "CAR-88",
+      "location": "Station Road",
+      "event": "ARRIVAL_SERVICE",
+      "details": "Separate insured vehicle serviced"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-11-17T18:30:00+05:30",
+      "vehicle_id": "CAR-44",
+      "location": "Ring Road Junction",
+      "event": "TOW_LOADED",
+      "details": "Flatbed departed scene"
+    }
+  ]
+}

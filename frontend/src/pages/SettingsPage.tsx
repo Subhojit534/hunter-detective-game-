@@ -285,7 +285,7 @@ export default function SettingsPage() {
     try {
       setIsTestingVoice(true);
       await playNarration(
-        'Contradiction Hunter audio check ready. Every flagged discrepancy is a lead for careful human review, never automatic proof of wrongdoing.'
+        'Contradiction Hunter audio check ready. Voice narration is working clearly.'
       );
     } catch {
       showToast('Voice playback could not start in this browser.', 'amber');
@@ -735,10 +735,6 @@ export default function SettingsPage() {
                   <p className="text-sm font-semibold text-slate-700 truncate">
                     <span className="font-extrabold">{displayName}</span>{' '}
                     <span className="text-slate-400">({displayEmail})</span>
-                  </p>
-
-                  <p className="text-xs text-slate-500">
-                    Fictional demo data — model flags require human review.
                   </p>
                 </div>
 

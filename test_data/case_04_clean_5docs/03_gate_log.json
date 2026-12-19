@@ -1,0 +1,13 @@
+{
+  "log_id": "CLN-LOG-03",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-12-05T11:00:00+05:30",
+      "vehicle_id": "VAN-31",
+      "location": "Main Gate",
+      "event": "ARRIVAL_GATE_OPEN"
+    }
+  ]
+}

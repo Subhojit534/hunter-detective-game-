@@ -1,0 +1,4 @@
+record_id,batch_id,vehicle_id,date,quantity,unit,origin,notes
+DSP-201,B-710,TRUCK-12,02/12/2026,120,units,Plant 2,Origin seal intact
+DSP-202,B-711,TRUCK-05,02/12/2026,45,packs,Plant 1,Verified
+DSP-203,B-712,TRUCK-09,02/12/2026,60,boxes,Plant 3,Verified

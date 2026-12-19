@@ -1,0 +1,27 @@
+{
+  "log_id": "GATE-13",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-12-02T08:30:00+05:30",
+      "vehicle_id": "TRUCK-05",
+      "location": "North Gate",
+      "event": "ARRIVAL_GATE_OPEN"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-12-02T09:15:00+05:30",
+      "vehicle_id": "TRUCK-12",
+      "location": "West Dock",
+      "event": "ARRIVAL_GATE_OPEN"
+    },
+    {
+      "entry_id": 3,
+      "timestamp": "2026-12-02T13:05:00+05:30",
+      "vehicle_id": "TRUCK-09",
+      "location": "North Gate",
+      "event": "ARRIVAL_GATE_OPEN"
+    }
+  ]
+}

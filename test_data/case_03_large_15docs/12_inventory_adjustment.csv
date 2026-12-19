@@ -1,0 +1,3 @@
+record_id,batch_id,vehicle_id,date,quantity,unit,status,notes
+ADJ-301,B-710,TRUCK-12,02/12/2026,96,units,Counted,Pending pallet #5 verification
+ADJ-302,B-713,TRUCK-03,02/12/2026,30,crates,Closed,Routine store restock

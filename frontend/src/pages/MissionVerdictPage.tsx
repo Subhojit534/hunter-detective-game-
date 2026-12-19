@@ -526,14 +526,6 @@ export default function MissionVerdictPage() {
           </div>
         </TactileCard>
 
-        {/* Ethical Guardrail Disclaimer */}
-        <div className="space-y-2">
-          <SimDisclaimerBanner compact />
-          <p className="text-center text-xs font-bold text-slate-500">
-            Reminder: Flag = lead for human review, never proof of wrongdoing.
-          </p>
-        </div>
-
         {submitError && (
           <div className="p-3.5 rounded-2xl bg-rose-50 border border-rose-200 text-xs sm:text-sm font-semibold text-rose-700 flex items-center gap-2">
             <AlertCircle className="w-4 h-4 shrink-0" />
