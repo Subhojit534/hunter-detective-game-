@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   ArrowRight,
@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { ConflictType } from '../types';
+import { api } from '../lib/api';
 import { useAuth } from '../lib/auth';
 import { ConflictBadge, TactileButton } from '../components/ui';
 
@@ -50,6 +51,11 @@ export default function LandingPage() {
   const [activeId, setActiveId] = useState<'quantity' | 'time'>('quantity');
 
   const active = MINI_CLASHES.find((c) => c.id === activeId) ?? MINI_CLASHES[0];
+
+  // Silently wake up the backend (e.g. Render free tier) while visitor reads the landing page.
+  useEffect(() => {
+    api.getHealth().catch(() => {});
+  }, []);
 
   const handleTryDemo = () => {
     enterDemoMode();

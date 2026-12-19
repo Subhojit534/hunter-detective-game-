@@ -156,12 +156,21 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+_raw_origins = os.getenv("ALLOWED_ORIGINS", "*").strip()
+if _raw_origins and _raw_origins != "*":
+    _cors_origins = [o.strip().rstrip("/") for o in _raw_origins.split(",") if o.strip()]
+    _cors_credentials = True
+else:
+    _cors_origins = ["*"]
+    _cors_credentials = False
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=_cors_origins,
+    allow_credentials=_cors_credentials,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=["Content-Disposition"],
 )
 
 app.mount("/audio-cache", StaticFiles(directory=str(AUDIO_CACHE_DIR)), name="audio-cache")
