@@ -1,0 +1,35 @@
+{
+  "log_id": "LOG-03",
+  "facility": "Central Warehouse",
+  "timezone": "IST (+05:30)",
+  "entries": [
+    {
+      "entry_id": "LOG-E1",
+      "timestamp": "2026-11-12T18:10:00+05:30",
+      "vehicle_id": "VAN-07",
+      "location": "North Gate",
+      "event": "ARRIVAL_GATE_OPEN"
+    },
+    {
+      "entry_id": "LOG-E2",
+      "timestamp": "2026-11-12T20:15:00+05:30",
+      "vehicle_id": "VAN-19",
+      "location": "South Gate",
+      "event": "ARRIVAL_GATE_OPEN"
+    },
+    {
+      "entry_id": "LOG-E3",
+      "timestamp": "2026-11-12T20:42:00+05:30",
+      "vehicle_id": null,
+      "location": "Loading Bay B",
+      "event": "MOTION_ALARM_TRIGGERED"
+    },
+    {
+      "entry_id": "LOG-E4",
+      "timestamp": "2026-11-12T21:10:00+05:30",
+      "vehicle_id": null,
+      "location": "Loading Bay B",
+      "event": "BAY_DOOR_LOCKED"
+    }
+  ]
+}

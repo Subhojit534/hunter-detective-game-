@@ -1,0 +1,88 @@
+{
+  "case_id": "sample-warehouse",
+  "title": "The Warehouse Midnight Shipment",
+  "disclaimer": "Potential discrepancy — requires human review, not proof of wrongdoing.",
+  "expected_conflicts": [
+    {
+      "id": "C1",
+      "type": "DATE_TIME",
+      "entity_label": "VAN-19",
+      "summary": "Arrival time mismatch for VAN-19: statement claims 9:00 PM (21:00) while gate log records 20:15.",
+      "source_a": {
+        "filename": "01_manager_statement.txt",
+        "value": "21:00",
+        "exact_quote": "Delivery van VAN-19 arrived at the North Gate at 9:00 PM on November 12, 2026."
+      },
+      "source_b": {
+        "filename": "03_gate_access_log.json",
+        "value": "20:15",
+        "ref": "LOG-E2"
+      },
+      "delta": "45 minutes"
+    },
+    {
+      "id": "C2",
+      "type": "LOCATION",
+      "entity_label": "VAN-19",
+      "summary": "Arrival gate mismatch for VAN-19: statement names North Gate while gate log records South Gate.",
+      "source_a": {
+        "filename": "01_manager_statement.txt",
+        "value": "North Gate",
+        "exact_quote": "Delivery van VAN-19 arrived at the North Gate at 9:00 PM on November 12, 2026."
+      },
+      "source_b": {
+        "filename": "03_gate_access_log.json",
+        "value": "South Gate",
+        "ref": "LOG-E2"
+      }
+    },
+    {
+      "id": "C3",
+      "type": "QUANTITY",
+      "entity_label": "Batch #W-402",
+      "summary": "Crate count mismatch for Batch #W-402: statement reports 50 crates while delivery receipt records 38 crates.",
+      "source_a": {
+        "filename": "01_manager_statement.txt",
+        "value": "50 crates",
+        "exact_quote": "Driver R. Verma handed over 50 sealed crates for Batch #W-402 at Loading Bay B."
+      },
+      "source_b": {
+        "filename": "02_delivery_receipt.csv",
+        "value": "38 crates",
+        "ref": "REC-01"
+      },
+      "delta": "12 crates"
+    },
+    {
+      "id": "C4",
+      "type": "SEQUENCE",
+      "entity_label": "Loading Bay B",
+      "summary": "Event order mismatch at Loading Bay B: statement claims bay was locked before motion alarm, while gate log shows motion alarm at 20:42 before door lock at 21:10.",
+      "source_a": {
+        "filename": "01_manager_statement.txt",
+        "value": "door_lock -> motion_alarm",
+        "exact_quote": "I locked Loading Bay B at 9:10 PM, and only after that did the warehouse motion alarm trigger."
+      },
+      "source_b": {
+        "filename": "03_gate_access_log.json",
+        "value": "20:42 MOTION_ALARM_TRIGGERED -> 21:10 BAY_DOOR_LOCKED",
+        "ref": "LOG-E3 / LOG-E4"
+      }
+    }
+  ],
+  "benign_controls": [
+    {
+      "id": "B1",
+      "kind": "SEPARATE_ENTITY",
+      "entity": "VAN-07 / W-403",
+      "reason": "Office stationery delivery (20 boxes by S. Rao at 18:10-18:25) is a separate trip and must NOT be cross-flagged against VAN-19 / W-402."
+    },
+    {
+      "id": "B2",
+      "kind": "HEDGED_ESTIMATE",
+      "statement_quote": "I finished checking the paperwork around 9:30 PM before closing the shift desk.",
+      "receipt_value": "21:24",
+      "reason": "Hedged estimate ('around 9:30 PM', ~6 minutes from 21:24 signed_time) is within human estimation tolerance and must be logged as a benign note rather than a hard conflict."
+    }
+  ]
+}

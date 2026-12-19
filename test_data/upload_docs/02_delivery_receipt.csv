@@ -1,0 +1,3 @@
+record_id,batch_id,vehicle_id,delivery_date,signed_time,driver_name,quantity_received,unit,condition,notes
+REC-01,W-402,VAN-19,12/11/2026,21:24,R. Verma,38,crates,sealed,"Unloaded at Loading Bay B; signed by shift desk"
+REC-02,W-403,VAN-07,12/11/2026,18:25,S. Rao,20,boxes,intact,"Office stationery delivery — separate trip"

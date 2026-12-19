@@ -1,0 +1,47 @@
+{
+  "case_id": "sample-warehouse",
+  "scripts": [
+    {
+      "script_id": "briefing",
+      "role": "narrator",
+      "ref": "Step 1",
+      "text": "Welcome to the Central Warehouse investigation. Three records from the evening of November 12, 2026 just landed on your desk: a shift manager's statement, a signed delivery receipt, and an automated gate access log. Your job is to separate real contradictions from harmless mix-ups."
+    },
+    {
+      "script_id": "clue_c1",
+      "role": "manager",
+      "ref": "DOC-01 Sent 2",
+      "text": "Delivery van VAN-19 arrived at the North Gate at 9:00 PM on November 12, 2026."
+    },
+    {
+      "script_id": "clue_c2",
+      "role": "narrator",
+      "ref": "LOG-E2",
+      "text": "Wait a second. The automated gate sensor logged VAN-19 entering the South Gate at 8:15 PM—both the gate and the clock disagree with the statement."
+    },
+    {
+      "script_id": "clue_c3",
+      "role": "manager",
+      "ref": "DOC-01 Sent 3",
+      "text": "Driver R. Verma handed over 50 sealed crates for Batch #W-402 at Loading Bay B."
+    },
+    {
+      "script_id": "clue_c4",
+      "role": "manager",
+      "ref": "DOC-01 Sent 4",
+      "text": "I locked Loading Bay B at 9:10 PM, and only after that did the warehouse motion alarm trigger."
+    },
+    {
+      "script_id": "trap_b1_b2",
+      "role": "narrator",
+      "ref": "REC-02 / DOC-01 Sent 5",
+      "text": "Careful, sleuth! Not every difference is a red flag. VAN-07 was a separate afternoon stationery run, and saying around 9:30 PM when paperwork was signed at 9:24 PM is a normal human estimate."
+    },
+    {
+      "script_id": "verdict",
+      "role": "narrator",
+      "ref": "Final Verdict",
+      "text": "Remember our detective rule: a flagged discrepancy is a lead for human review, never proof of wrongdoing. Lock in the findings that deserve a follow-up."
+    }
+  ]
+}
