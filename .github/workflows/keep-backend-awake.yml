@@ -1,0 +1,23 @@
+name: Keep Render Backend Awake
+
+on:
+  schedule:
+    # Pings every 10 minutes (Render free tier sleeps after ~15 min idle)
+    - cron: "*/10 * * * *"
+  workflow_dispatch: # Allows manual one-click test from the Actions tab
+
+permissions: {}
+
+jobs:
+  ping-health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ping backend /api/health
+        env:
+          HEALTH_URL: ${{ vars.BACKEND_HEALTH_URL || 'https://contradiction-hunter-api.onrender.com/api/health' }}
+        run: |
+          echo "Pinging $HEALTH_URL"
+          curl --fail --silent --show-error --location --max-time 60 --retry 2 --retry-delay 5 "$HEALTH_URL"
+          echo ""
+          echo "Backend responded cleanly."
